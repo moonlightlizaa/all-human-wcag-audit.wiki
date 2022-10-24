@@ -19,4 +19,5 @@ Het las wel het hele contactformulier voor en gaf aan wat je moet doen om het in
 ## Link
 
 Bij links gaf het ook de naam van de pagina. 
+
 <img width="1089" alt="Screenshot 2022-10-24 at 7 31 18 PM" src="https://user-images.githubusercontent.com/106411511/197589195-f74861b9-523d-442c-a3fb-973887d56071.png">
