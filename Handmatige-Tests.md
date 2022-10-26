@@ -73,5 +73,6 @@ De social media icoontjes zijn klikbaar maar er zit geen effect op.
 
 <img width="1387" alt="Screenshot 2022-10-26 at 5 43 59 PM" src="https://user-images.githubusercontent.com/106411511/198072749-526f879c-d388-49b2-9a0d-873e3e8bc4e1.png">
 
+***
 
-
+# Headings & Landmarks test
