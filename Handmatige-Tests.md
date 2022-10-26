@@ -22,7 +22,7 @@ Het las wel het hele contactformulier voor en gaf aan wat je moet doen om het in
 
 Bij linkjes gaf het ook de naam van de pagina. 
 
-<img width="1089" alt="Screenshot 2022-10-24 at 7 31 18 PM" src="https://user-images.githubusercontent.com/106411511/197589195-f74861b9-523d-442c-a3fb-973887d56071.png">
+<img width="1789" alt="Screenshot 2022-10-24 at 7 31 18 PM" src="https://user-images.githubusercontent.com/106411511/197589195-f74861b9-523d-442c-a3fb-973887d56071.png">
 
 ***
 
@@ -32,9 +32,9 @@ Bij linkjes gaf het ook de naam van de pagina.
 
 WorkJam maakt gebruik van een hover effect in de navbar. Ook verschijnt er (waar het mogelijk is) gelijk een dropdown menu als je met je muis erover heen gaat. Er zit ook een hover effect over de buttons heen, maar je ziet niet heel veel verschil. 
 
-<img width="921" alt="Screenshot 2022-10-26 at 5 20 09 PM" src="https://user-images.githubusercontent.com/106411511/198066980-f75e1c97-b26e-47f6-9466-c175c2e6ca4e.png">
-<img width="548" alt="Screenshot 2022-10-26 at 5 24 33 PM" src="https://user-images.githubusercontent.com/106411511/198068226-182af020-a38e-4b07-9f7e-239b392237fe.png">
-<img width="609" alt="Screenshot 2022-10-26 at 5 24 42 PM" src="https://user-images.githubusercontent.com/106411511/198068224-da302d81-243d-4f68-a5cb-946a7560df5f.png">
+<img width="1700" alt="Screenshot 2022-10-26 at 5 20 09 PM" src="https://user-images.githubusercontent.com/106411511/198066980-f75e1c97-b26e-47f6-9466-c175c2e6ca4e.png">
+<img width="600" alt="Screenshot 2022-10-26 at 5 24 33 PM" src="https://user-images.githubusercontent.com/106411511/198068226-182af020-a38e-4b07-9f7e-239b392237fe.png">
+<img width="600" alt="Screenshot 2022-10-26 at 5 24 42 PM" src="https://user-images.githubusercontent.com/106411511/198068224-da302d81-243d-4f68-a5cb-946a7560df5f.png">
 
 ***
 ## Main
@@ -59,6 +59,19 @@ Ook kwam er bij dit deel tijden het keyboard testen geen duidelijkheid dat je da
 <img width="1705" alt="Screenshot 2022-10-26 at 5 35 33 PM" src="https://user-images.githubusercontent.com/106411511/198070715-9d2b4524-aff2-46a6-a026-e5eed6536de3.png">
 
 ***
+
+Als je hier over de buttons heen gaat dan is er een hover effect van de lichtgrijze kleur naar de roze kleur 
+
+<img width="1328" alt="Screenshot 2022-10-26 at 5 38 57 PM" src="https://user-images.githubusercontent.com/106411511/198071519-f590819f-2dba-4ae3-a867-422d5d9260b6.png">
+
+***
+
 ## Footer
+
+In de footer word er ook gebruik gemaakt van hover effects op alle linkjes naar andere pagina's en ook op het email adres. 
+De social media icoontjes zijn klikbaar maar er zit geen effect op. 
+
+<img width="1387" alt="Screenshot 2022-10-26 at 5 43 59 PM" src="https://user-images.githubusercontent.com/106411511/198072749-526f879c-d388-49b2-9a0d-873e3e8bc4e1.png">
+
 
 
