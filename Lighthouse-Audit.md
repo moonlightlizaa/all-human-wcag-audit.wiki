@@ -34,3 +34,19 @@ De headers zijn niet goed gebruikt, dit heeft Lighthouse aangegeven en met de to
 Niet alle linkjes hebben een naam gekregen die het goed beschrijft. Dit is wel belangrijk om te hebben voor bijvoorbeeld, screenreaders. Dit zou je heel makkelijk kunnen aanpassen door een goeie beschrijving toe te voegen 
 
 <img width="457" alt="Screenshot 2022-10-26 at 8 29 07 PM" src="https://user-images.githubusercontent.com/106411511/198107036-a8a43728-d349-4d20-9eda-b42feea47abe.png">
+
+## Passed Audits
+
+Er zijn ook wel dingen goed gegaan op de site van WorkJam.
+
+### Image elements have [alt] attributes.
+
+De afbeeldingen hebben een alt gekregen in de code. Dit zorgt ervoor dat screen# readers een beschrijving kunnen geven van wat er te zien in op de afbeelding. 
+
+### <html> element has a [lang] attribute & <html> element has a valid value for its [lang] attribute.
+
+De [lang] attribute zorgt ervoor dat een screenreader de juiste taal gebruikt.
+
+### < video > elements contain a < track > element with [kind="captions"]
+
+Dit is handig voor slechthorende en dover mensen. 
