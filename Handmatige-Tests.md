@@ -6,6 +6,8 @@ Ik probeerde door de website heen te komen met het gebruiken van mijn keyboard, 
 
 Bij het contactformulier kan je zien dat er wel een roze rand eromheen komt, maar bij de rest van de homepage gebeurd dit niet.
 
+***
+
 # Screenreader Test
 
 Op mijn MacBook heb ik gebruik gemaakt van de Voice Over functie die Apple heeft. Dit werkte niet op alles. Ik kon alleen linkjes en het contactformulier met mijn toetsenbord selecteren, maar tekst werd alleen voorgelezen als ik het echt met mijn muis ging selecteren. En dat is niet echt handig als je de tekst in de eerste instantie niet eens kan zien.
@@ -18,6 +20,45 @@ Het las wel het hele contactformulier voor en gaf aan wat je moet doen om het in
 
 ## Link
 
-Bij links gaf het ook de naam van de pagina. 
+Bij linkjes gaf het ook de naam van de pagina. 
 
 <img width="1089" alt="Screenshot 2022-10-24 at 7 31 18 PM" src="https://user-images.githubusercontent.com/106411511/197589195-f74861b9-523d-442c-a3fb-973887d56071.png">
+
+***
+
+# Interactive Elements Test
+
+## Header 
+
+WorkJam maakt gebruik van een hover effect in de navbar. Ook verschijnt er (waar het mogelijk is) gelijk een dropdown menu als je met je muis erover heen gaat. Er zit ook een hover effect over de buttons heen, maar je ziet niet heel veel verschil. 
+
+<img width="921" alt="Screenshot 2022-10-26 at 5 20 09 PM" src="https://user-images.githubusercontent.com/106411511/198066980-f75e1c97-b26e-47f6-9466-c175c2e6ca4e.png">
+<img width="548" alt="Screenshot 2022-10-26 at 5 24 33 PM" src="https://user-images.githubusercontent.com/106411511/198068226-182af020-a38e-4b07-9f7e-239b392237fe.png">
+<img width="609" alt="Screenshot 2022-10-26 at 5 24 42 PM" src="https://user-images.githubusercontent.com/106411511/198068224-da302d81-243d-4f68-a5cb-946a7560df5f.png">
+
+***
+## Main
+
+Links onderaan is er een link naar de blog van Workjam, de tekst eromheen draait rond. 
+Toen ik bezig was met het testen van de screenreader, werd de tekst dat rond draait gespeld. 
+
+<img width="200" alt="Screenshot 2022-10-26 at 5 28 02 PM" src="https://user-images.githubusercontent.com/106411511/198069005-a6312f3a-76b1-4a12-9539-5730f0237c8d.png">
+
+***
+
+WorkJam laat hier een overzicht zien van hun klanten. De logo's bewegen van links naar rechts of van rechts naar links. 
+
+<img width="1792" alt="Screenshot 2022-10-26 at 5 30 59 PM" src="https://user-images.githubusercontent.com/106411511/198069688-ec5f215f-9d83-4a07-8acd-97b15e65be7f.png">
+
+***
+
+Deze "blokken" leiden naar andere pagina's maar als je eroverheen gaat met je muis veranderd er niets, het heeft geen hover effect dus je zou eigenlijk niet echt weten dat het ergens heen gaat tenzij je nieuwsgierig genoeg bent om er op te klikken. 
+
+Ook kwam er bij dit deel tijden het keyboard testen geen duidelijkheid dat je daar bent, er kwam geen rand omheen. 
+ 
+<img width="1705" alt="Screenshot 2022-10-26 at 5 35 33 PM" src="https://user-images.githubusercontent.com/106411511/198070715-9d2b4524-aff2-46a6-a026-e5eed6536de3.png">
+
+***
+## Footer
+
+
