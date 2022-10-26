@@ -77,3 +77,7 @@ De social media icoontjes zijn klikbaar maar er zit geen effect op.
 
 # Headings & Landmarks test
 
+Ik heb via Lighthouse en [WAVE](https://wave.webaim.org/report#/workjam.com) kunnen bekijken of de headers wel op een goeie volgorde zijn gebruikt. Dit was helaas niet goed gebruikt. H2 was op een bepaald moment overgeslagen, waardoor er een error ontstond. 
+
+<img width="1750" alt="Screenshot 2022-10-26 at 8 57 02 PM" src="https://user-images.githubusercontent.com/106411511/198112768-63fed26c-f6d1-4b3b-84e2-77a1fe50f03c.png">
+
