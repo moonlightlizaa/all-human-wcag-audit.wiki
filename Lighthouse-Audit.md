@@ -16,7 +16,7 @@ Je kan ook specifiek zien of de headers goed zijn gebruikt.
 
 ### Background and foreground colors do not have a sufficient contrast ratio.
 
-Het kleurcontrast van de buttons is niet goed, dit is niet fijn voor mensen die niet goed kunnen zien en/of kleurenblind zijn. 
+Het kleurcontrast van de buttons is niet goed, dit is niet fijn voor mensen die niet goed kunnen zien en/of kleurenblind zijn. Dit zou je makkelijk kunnen oplossen door de roze kleur wat donkerder te maken. 
 
 <img width="455" alt="Screenshot 2022-10-26 at 8 10 52 PM" src="https://user-images.githubusercontent.com/106411511/198103591-8169d13e-4895-420f-80ae-d1acb9f257e4.png">
 
@@ -31,6 +31,6 @@ De headers zijn niet goed gebruikt, dit heeft Lighthouse aangegeven en met de to
 
 ### Links do not have a discernible name
 
-Niet alle linkjes hebben een naam gekregen die het goed beschrijft. Dit is wel belangrijk om te hebben voor bijvoorbeeld, screenreaders. 
+Niet alle linkjes hebben een naam gekregen die het goed beschrijft. Dit is wel belangrijk om te hebben voor bijvoorbeeld, screenreaders. Dit zou je heel makkelijk kunnen aanpassen door een goeie beschrijving toe te voegen 
 
 <img width="457" alt="Screenshot 2022-10-26 at 8 29 07 PM" src="https://user-images.githubusercontent.com/106411511/198107036-a8a43728-d349-4d20-9eda-b42feea47abe.png">
