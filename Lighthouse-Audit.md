@@ -43,10 +43,14 @@ Er zijn ook wel dingen goed gegaan op de site van WorkJam.
 
 De afbeeldingen hebben een alt gekregen in de code. Dit zorgt ervoor dat screen# readers een beschrijving kunnen geven van wat er te zien in op de afbeelding. 
 
-### <html> element has a [lang] attribute & <html> element has a valid value for its [lang] attribute.
+### < html > element has a [lang] attribute & <html> element has a valid value for its [lang] attribute.
 
 De [lang] attribute zorgt ervoor dat een screenreader de juiste taal gebruikt.
 
 ### < video > elements contain a < track > element with [kind="captions"]
 
 Dit is handig voor slechthorende en dover mensen. 
+
+### [aria-*] attributes have valid values
+
+Hierdoor kunnen screenreaders  hun werk doen.
